@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta property="og:url" content="https://fabrycio10721.github.io/ca-quimica/">
+  <title>Centro Acadêmico de Química</title>
+  <meta name="description" content="WhatsApp dos discentes, calendário acadêmico de 2027, horário de Química 2027.1 e e-mails de contato da UNEAL.">
+  <meta name="theme-color" content="#102654">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Centro Acadêmico de Química">
+  <meta property="og:description" content="WhatsApp dos discentes, calendário acadêmico de 2027, horário de Química 2027.1 e e-mails de contato da UNEAL.">
+  <meta property="og:image" content="https://fabrycio10721.github.io/ca-quimica/imagens/previa.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Centro Acadêmico de Química">
+  <meta name="twitter:description" content="WhatsApp dos discentes, calendário acadêmico de 2027, horário de Química 2027.1 e e-mails de contato da UNEAL.">
+  <meta name="twitter:image" content="https://fabrycio10721.github.io/ca-quimica/imagens/previa.jpg">
+  <link rel="icon" href="imagens/seatomo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="config.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="capa">
+    <svg class="moleculas" aria-hidden="true" width="100%" height="100%">
+      <defs>
+        <pattern id="quimica" x="50%" y="50%" width="500" height="235" patternUnits="userSpaceOnUse">
+          <g stroke="var(--marinho)" stroke-width="1.6" opacity=".18">
+            <path d="M-10 74 42 44l52 30v60l-52 30-52-30M42 164v60M94 74l56-32 55 32 54-31M94 134l57 33 54-32 55 32 55-32v-62l-56-30V-20M315 73l55-31 51 30v60l-50 29-56-26M371 161v60M421 72l53-30 50 28M101 79v50m55 29 44-25m122-54 46-27m44 25v48M48 55l37 22"/>
+          </g>
+          <g fill="var(--rosa)">
+            <circle cx="94" cy="74" r="8"/><circle cx="371" cy="161" r="9"/>
+            <circle cx="259" cy="43" r="6"/>
+          </g>
+          <g fill="var(--marinho)" opacity=".6">
+            <circle cx="42" cy="164" r="6"/><circle cx="205" cy="135" r="6"/>
+            <circle cx="315" cy="73" r="7"/><circle cx="421" cy="72" r="5"/>
+          </g>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#quimica)"/>
+    </svg>
+    <img id="foto" alt="Brasão da Universidade Estadual de Alagoas" fetchpriority="high">
+    <button id="compartilhar" aria-label="Compartilhar página" title="Compartilhar página" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 15V2.5m-5 5 5-5 5 5M5 10H3.8v9a2 2 0 0 0 2 2h12.4a2 2 0 0 0 2-2v-9H19"/>
+      </svg>
+    </button>
+  </header>
+  <main>
+    <img id="logo" alt="">
+    <h1></h1>
+    <div id="perfil">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/>
+        <circle cx="12" cy="12" r="4.4"/>
+        <circle cx="17.8" cy="6.3" r="1.3" fill="currentColor" stroke="none"/>
+      </svg>
+      <span></span>
+    </div>
+    <div class="divisor" aria-hidden="true"></div>
+    <p id="chamada"></p>
+    <nav aria-label="Links para estudantes">
+      <ul id="botoes"></ul>
+    </nav>
+    <noscript>Ative o JavaScript para acessar os links do centro acadêmico.</noscript>
+  </main>
+  <footer aria-hidden="true">
+    <svg width="100%" height="80">
+      <defs>
+        <pattern id="laboratorio" patternUnits="userSpaceOnUse" x="50%" width="340" height="80"
+                 patternTransform="translate(-34 0)">
+          <g stroke="var(--rotulo)" stroke-width="1.9">
+            <!-- Átomo -->
+            <g transform="translate(34 40)">
+              <ellipse rx="21" ry="8"/>
+              <ellipse rx="21" ry="8" transform="rotate(60)"/>
+              <ellipse rx="21" ry="8" transform="rotate(-60)"/>
+              <circle r="3.6" fill="var(--rosa)" stroke="none"/>
+              <circle cx="18" cy="-4" r="2.8" fill="var(--rosa)" stroke="none"/>
+            </g>
+            <!-- Tubo de ensaio -->
+            <g transform="translate(102 40) rotate(30)">
+              <path d="M-9-18H9M-6-18V12a6 6 0 0 0 12 0V-18M-6-11h4m-4 6h3"/>
+              <path fill="var(--rosa)" stroke="none" d="M-3.5 3l7-4v13a3.5 3.5 0 0 1-7 0Z"/>
+              <circle cx="-6" cy="-24" r="2" stroke="var(--rosa)"/>
+            </g>
+            <!-- Anel benzênico -->
+            <g transform="translate(170 40)" stroke="var(--rosa)">
+              <path d="M0-17 15-8.5v17L0 17l-15-8.5v-17ZM0-17v-7M-15 8.5l-6 3.5M15 8.5l6 3.5"/>
+              <circle r="9"/>
+            </g>
+            <!-- Molécula -->
+            <g transform="translate(238 40)">
+              <path d="M-5-3l-9-5M4-5l6-8M3 6l4 8"/>
+              <circle r="6.5" fill="var(--rosa)" stroke="none"/>
+              <circle cx="-17" cy="-10" r="4"/>
+              <circle cx="13" cy="-16" r="4.5"/>
+              <circle cx="9" cy="17" r="4"/>
+            </g>
+            <!-- Erlenmeyer -->
+            <g transform="translate(306 40)">
+              <path d="M-8-17H8M-5-17V-5L-16 13Q-19 18-13 18H13Q19 18 16 13L5-5V-17"/>
+              <path fill="var(--rosa)" stroke="none" d="M-7 3Q-3 1 0 3T8 4L14 15H-14Z"/>
+              <g fill="var(--rosa)" stroke="none">
+                <circle cy="-3" r="1.6"/><circle cx="10" cy="-9" r="1.8"/>
+                <circle cx="15" cy="-18" r="2.4"/>
+              </g>
+            </g>
+          </g>
+          <g fill="var(--rosa)">
+            <circle cx="134" cy="54" r="2.5"/>
+            <circle cx="204" cy="26" r="2.5"/>
+          </g>
+        </pattern>
+      </defs>
+      <rect width="100%" height="80" fill="url(#laboratorio)"/>
+    </svg>
+  </footer>
+
+  <dialog id="pendente" aria-labelledby="destino">
+    <form method="dialog">
+      <h2 id="destino"></h2>
+      <button aria-label="Fechar" class="fechar">×</button>
+    </form>
+    <p>Este endereço ainda não está disponível.</p>
+  </dialog>
+  <dialog id="partilha" aria-labelledby="titulo-compartilhar">
+    <form method="dialog">
+      <h2 id="titulo-compartilhar">Compartilhar página</h2>
+      <button aria-label="Fechar" class="fechar">×</button>
+    </form>
+    <div id="selecao">
+      <input type="text" readonly aria-label="Endereço da página">
+      <button type="button" id="copiar">Copiar link</button>
+    </div>
+    <p id="mensagem" role="status"></p>
+  </dialog>
+
+  <!-- Desenhos dos ícones. Os links e as cores são escolhidos em config.js. -->
+  <svg class="icones" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="seta" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M6 5h13v13"/>
+    </symbol>
+    <symbol id="whatsapp" viewBox="0 0 24 24">
+      <path d="M3.8 17.25A9.8 9.8 0 1 1 7.2 20.6L2 22Z"/>
+      <path fill="currentColor" stroke="none" d="M8 6.7c.3-.3.9-.3 1.4-.2.4 0 .5.5 1.4 2.6.2.6-.4 1.1-1 1.8-.2.2-.1.5.1.8 1.1 1.7 2.2 2.4 3.6 3 .3.2.5.1.7-.2l1.1-1.3c.2-.3.5-.3.9-.1l2.1 1.1c.4.2.3.6.3.9-.3 1.7-2 2.5-3.5 2.3-2.8-.5-6.4-3-7.9-6.6C6.5 9.1 6.8 7.8 8 6.7Z"/>
+    </symbol>
+    <symbol id="calendario" viewBox="0 0 24 24">
+      <rect x="3" y="4.5" width="18" height="17" rx="2.6"/>
+      <path d="M7.5 2v5M16.5 2v5M3 10h18M7.5 14h.1m4.4 0h.1m4.4 0h.1M7.5 17.6h.1m4.4 0h.1"/>
+    </symbol>
+    <symbol id="aviso" viewBox="0 0 24 24">
+      <path d="M8 8 18 4v14L8 14H5a3 3 0 0 1 0-6ZM8 8v6m-3 0 2 7h3l-2-7m13-5a3.3 3.3 0 0 1 0 4"/>
+    </symbol>
+    <symbol id="relogio" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2.5"/>
+    </symbol>
+    <symbol id="evento" viewBox="0 0 24 24">
+      <path d="M2 6a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1v4a2 2 0 0 0 0 4v4a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-4a2 2 0 0 0 0-4Zm13 0v2m0 3v2m0 3v2"/>
+    </symbol>
+    <symbol id="livro" viewBox="0 0 24 24">
+      <path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/>
+    </symbol>
+    <symbol id="grupo" viewBox="0 0 24 24">
+      <circle cx="9" cy="7" r="4"/>
+      <path d="M2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2M16 3a4 4 0 0 1 0 8m2 3q4 1 4 6"/>
+    </symbol>
+    <symbol id="formulario" viewBox="0 0 24 24">
+      <rect x="8" y="2" width="8" height="4" rx="1.5"/>
+      <path d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2M8 11h8m-8 5h6"/>
+    </symbol>
+    <symbol id="universidade" viewBox="0 0 24 24">
+      <path d="M2 8 12 2l10 6v1H2ZM5 12v6m5-6v6m4-6v6m5-6v6M2 21h20"/>
+    </symbol>
+    <symbol id="contato" viewBox="0 0 24 24">
+      <rect x="2" y="4.5" width="20" height="15" rx="3"/>
+      <path d="m3 6 9 7 9-7"/>
+    </symbol>
+    <symbol id="link" viewBox="0 0 24 24">
+      <path d="m10 8 4-4a4.3 4.3 0 0 1 6 6l-4 4m-2 2-4 4a4.3 4.3 0 0 1-6-6l4-4m0 6 8-8"/>
+    </symbol>
+  </svg>
+</body>
+</html>

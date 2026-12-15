@@ -1,0 +1,194 @@
+/* As variáveis de cores (--marinho, --fundo etc.) vêm de config.js → cores. */
+:root {
+  --altura-capa: clamp(174px, 22vw, 212px);
+  --diametro: clamp(122px, 16vw, 152px);
+  --sombra: 0 5px 18px rgb(9 32 75 / 13%);
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("fontes/dm-sans.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  font: 500 1rem/1.4 "DM Sans", sans-serif;
+  background: var(--fundo);
+  color: var(--marinho);
+}
+a { text-decoration: none; color: inherit; }
+button, input { color: inherit; font: inherit; }
+button { padding: 0; border: 0; cursor: pointer; }
+button, a { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid var(--destaque); outline-offset: 4px; }
+svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.9;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.icones { position: absolute; width: 0; height: 0; overflow: hidden; }
+.capa {
+  position: relative;
+  overflow: hidden;
+  height: var(--altura-capa);
+  background: linear-gradient(110deg, #f9dcea, #fcf7fc 45%, #f4f7ff 56%, #d6e8fc);
+  background: linear-gradient(110deg, color-mix(in srgb, var(--rosa) 32%, white), white 49%, color-mix(in srgb, var(--azul) 36%, white));
+}
+.moleculas {
+  width: 100%;
+  height: 100%;
+  stroke: none;
+  opacity: .72;
+  mask-image: linear-gradient(90deg, black, black 20%, transparent 45% 55%, black 80%, black);
+}
+#foto {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  height: calc(100% - var(--diametro) * .56 - 25px);
+  width: auto;
+  mix-blend-mode: multiply;
+}
+#compartilhar {
+  position: absolute;
+  top: max(16px, env(safe-area-inset-top));
+  right: max(18px, env(safe-area-inset-right));
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--fundo);
+  box-shadow: var(--sombra);
+}
+#compartilhar svg { width: 21px; height: 21px; }
+main {
+  position: relative;
+  margin: calc(var(--diametro) * -.56) auto 44px;
+  width: min(580px, 90%);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+#logo {
+  width: var(--diametro);
+  height: var(--diametro);
+  display: block;
+  object-fit: contain;
+  padding: calc(var(--diametro) * .075);
+  margin: 0 auto;
+  border-radius: 50%;
+  background: var(--fundo);
+  box-shadow: var(--sombra);
+}
+h1 {
+  margin: 16px 0 0;
+  font-weight: 800;
+  font-size: clamp(1.45rem, 6.2vw, 2.35rem);
+  text-wrap: balance;
+  line-height: 1.15;
+  letter-spacing: -.045em;
+}
+#perfil {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  gap: 7px;
+  color: var(--texto);
+  font-size: 1rem;
+  max-width: 100%;
+}
+#perfil[hidden] { display: none; }
+#perfil svg { width: 19px; height: 19px; flex-shrink: 0; }
+.divisor {
+  width: 68px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--marinho) 50%, var(--rosa) 50%);
+  border-radius: 10px;
+  margin: 7px auto 15px;
+}
+#chamada { color: var(--texto); margin: 0 0 22px; }
+#botoes {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 13px;
+}
+.botao {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr) 26px;
+  padding: 14px 19px;
+  align-items: center;
+  gap: 10px;
+  min-height: 62px;
+  background: var(--marinho);
+  border-radius: 999px;
+  color: var(--rotulo);
+  font-weight: 750;
+  font-size: clamp(.79rem, 2.7vw, .92rem);
+  letter-spacing: .075em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.botao svg:first-child { color: var(--icone); justify-self: center; }
+.botao svg:last-child { justify-self: end; width: 19px; height: 19px; }
+.botao, button { transition: transform .16s ease, background-color .16s ease, box-shadow .16s ease; }
+@media (hover: hover) {
+  .botao:hover {
+    background: var(--destaque);
+    box-shadow: var(--sombra);
+    transform: translateY(-2px);
+  }
+  button:hover { transform: scale(1.04); }
+}
+.botao:active, button:active { transform: scale(.97); }
+@media (prefers-reduced-motion: reduce) {
+  .botao, button { transition: none; transform: none !important; }
+}
+@media (min-width: 600px) {
+  .botao { min-height: 66px; padding-inline: 26px; gap: 16px; }
+  .botao svg:first-child { width: 26px; height: 26px; }
+  #perfil, #chamada { font-size: 1.075rem; }
+  #compartilhar { top: 24px; right: 28px; }
+  #botoes { gap: 15px; }
+  main { margin-bottom: 60px; }
+}
+@media (max-width: 359px) {
+  .botao { padding-inline: 14px; gap: 6px; letter-spacing: .045em; }
+}
+footer { margin-top: auto; background: var(--marinho); }
+footer svg { width: 100%; height: 80px; stroke: none; }
+dialog {
+  color: var(--marinho);
+  background: var(--fundo);
+  border: 0;
+  padding: 22px;
+  border-radius: 22px;
+  width: min(420px, 90%);
+  box-shadow: var(--sombra);
+}
+dialog::backdrop { background: rgb(10 26 56 / 52%); }
+dialog form { display: flex; align-items: center; justify-content: space-between; }
+dialog h2 { margin: 0; font-size: 1.3rem; }
+.fechar { width: 44px; height: 44px; font-size: 2rem; background: transparent; }
+dialog input, #copiar { width: 100%; margin-top: 16px; border-radius: 12px; padding: 12px; }
+dialog input { border: 1px solid var(--texto); background: var(--fundo); }
+#copiar { color: var(--rotulo); background: var(--marinho); font-weight: 700; }
+#mensagem { margin: 12px 0 0; color: var(--texto); }
+#mensagem:empty { display: none; }
