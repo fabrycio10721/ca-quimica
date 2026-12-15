@@ -51,7 +51,7 @@ const config = {
     { texto: "WhatsApp dos discentes", link: "https://exemplo.com/whatsapp", icone: "whatsapp", cor: "verde" },
     { texto: "Calendário acadêmico 2027", link: "https://exemplo.com/calendario-2027", icone: "calendario", cor: "amarelo" },
     { texto: "Horário acadêmico de Química 2027.1", link: "https://exemplo.com/quimica-2027-1", icone: "relogio", cor: "azul" },
-    { texto: "E-mail da coordenação", link: "coordenacao@example.com", icone: "contato", cor: "rosa" },
+    { texto: "E-mail da coordenação", link: "quimica.campus3@uneal.edu.br", icone: "contato", cor: "rosa" },
     { texto: "E-mail da direção do campus", link: "direcao@example.com", icone: "contato", cor: "lilas" },
     { texto: "E-mail do laboratório", link: "laboratorio@example.com", icone: "contato", cor: "verde" },
     { texto: "E-mail da secretaria geral", link: "secretaria@example.com", icone: "contato", cor: "amarelo" },
